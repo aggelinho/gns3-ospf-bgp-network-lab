@@ -1,0 +1,13 @@
+R1
+- OSPF neighbor R2 (10.255.255.2): Full
+- OSPF neighbor R3 (10.255.255.3): Full
+- eBGP R1 AS10846 <-> R4 AS10946: Established
+- Prefix count received from R4: 8
+- ECMP observed for 108.46.9.8/30
+
+R4
+- OSPF neighbor R5 (10.255.255.5): Full
+- OSPF neighbor R6 (10.255.255.6): Full
+- eBGP R4 AS10946 <-> R1 AS10846: Established
+- Prefix count received from R1: 10
+- ECMP observed for 109.46.9.8/30

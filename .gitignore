@@ -1,0 +1,28 @@
+# GNS3 portable projects / VM state
+*.gns3project
+
+# Virtual machine images
+*.qcow
+*.qcow2
+*.img
+*.vmdk
+*.vdi
+*.iso
+
+# GNS3 runtime folders
+project-files/qemu/
+project-files/dynamips/
+project-files/iou/
+project-files/docker/
+project-files/vpcs/
+
+# Packet captures and logs
+*.pcap
+*.pcapng
+*.log
+*.tmp
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/

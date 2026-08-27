@@ -1,0 +1,12 @@
+Debian12.6-1
+IP: 108.46.9.14/30
+
+ping -c 4 109.46.9.14
+4 packets transmitted, 4 received, 0% packet loss
+
+traceroute 109.46.9.14
+1  108.46.9.13
+2  108.46.9.1
+3  192.168.5.2
+4  109.46.9.2
+5  109.46.9.14
